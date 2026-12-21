@@ -106,29 +106,23 @@ Open the frontend URL displayed in your terminal (usually `http://localhost:5173
 
 ## 6. Application Screenshots
 
-Add screenshots of the working application in the `screenshots` folder.
+### Login Page
+![Login Page](screenshots/login.png)
 
-Suggested screenshots:
-
-- Login Page
-- Dashboard
-- Member Management
-- Add/Edit Member
-- Attendance Management
-- Attendance History
-- Engagement Monitoring
-- Reports and Analytics
-
-Example:
-
-```markdown
+### Dashboard
 ![Dashboard](screenshots/dashboard.png)
 
+### Member Management
 ![Member Management](screenshots/members.png)
 
+### Attendance Management
 ![Attendance Management](screenshots/attendance.png)
-```
 
+### Engagement Monitoring
+![Engagement Monitoring](screenshots/engagement.png)
+
+### Reports and Analytics
+![Reports and Analytics](screenshots/reports.png)
 ## 7. Team Contributions
 
 **Full Stack Development (FSD):**
