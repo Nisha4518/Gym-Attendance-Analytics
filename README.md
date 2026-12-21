@@ -104,26 +104,7 @@ Open the frontend URL displayed in your terminal (usually `http://localhost:5173
 | FSD and AI Integration | Not Started |
 | Final Testing and Deployment | Not Started |
 
-## 6. Application Screenshots
-
-### Login Page
-![Login Page](screenshots/login.png)
-
-### Dashboard
-![Dashboard](screenshots/dashboard.jpeg)
-
-### Member Management
-![Member Management](screenshots/members.jpeg)
-
-### Attendance Management
-![Attendance Management](screenshots/attendance.jpeg)
-
-### Engagement Monitoring
-![Engagement Monitoring](screenshots/engagement.jpeg)
-
-### Reports and Analytics
-![Reports and Analytics](screenshots/reports.jpeg)
-## 7. Team Contributions
+## 6. Team Contributions
 
 **Full Stack Development (FSD):**
 - Frontend development using React.js.
@@ -132,7 +113,7 @@ Open the frontend URL displayed in your terminal (usually `http://localhost:5173
 - Member and attendance management.
 - Dashboard, engagement monitoring, and reports.
 
-## 8. Repository
+## 7. Repository
 
 GitHub: https://github.com/Nisha4518/Gym-Attendance-Analytics
 
