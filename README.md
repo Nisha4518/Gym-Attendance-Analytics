@@ -110,19 +110,19 @@ Open the frontend URL displayed in your terminal (usually `http://localhost:5173
 ![Login Page](screenshots/login.png)
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/dashboard.jpeg)
 
 ### Member Management
-![Member Management](screenshots/members.png)
+![Member Management](screenshots/members.jpeg)
 
 ### Attendance Management
-![Attendance Management](screenshots/attendance.png)
+![Attendance Management](screenshots/attendance.jpeg)
 
 ### Engagement Monitoring
-![Engagement Monitoring](screenshots/engagement.png)
+![Engagement Monitoring](screenshots/engagement.jpeg)
 
 ### Reports and Analytics
-![Reports and Analytics](screenshots/reports.png)
+![Reports and Analytics](screenshots/reports.jpeg)
 ## 7. Team Contributions
 
 **Full Stack Development (FSD):**
